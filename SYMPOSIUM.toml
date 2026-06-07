@@ -1,0 +1,5 @@
+name = "rust-a-la-niko"
+crates = ["*"]
+
+[[skills]]
+source.path = "."
